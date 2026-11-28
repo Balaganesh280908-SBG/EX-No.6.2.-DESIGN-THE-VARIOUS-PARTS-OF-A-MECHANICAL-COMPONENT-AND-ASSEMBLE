@@ -26,11 +26,21 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 ### STEP 1: 
 Open Autodesk Fusion 360 and create a new design.Select Create Sketch and choose the XY plane.Select the Rectangle tool and draw a rectangle.Set the length as 64 mm and width as 35 mm.Click Finish Sketch.Select Extrude and enter 6 mm.Click OK to create the chair seat.
 
-### STEP 2: Importing the components.
+# <img width="833" height="531" alt="image" src="https://github.com/user-attachments/assets/937270fa-b97a-4176-9d28-7b4218b2c8ce" />
+# <img width="177" height="618" alt="image" src="https://github.com/user-attachments/assets/6fc52b44-9218-41ce-837b-7e5a2c7a4b10" />
+
+
+### STEP 2: 
 Select the bottom face of the chair seat and click Create Sketch.Draw four rectangles at the four corners of the seat.Set the leg dimensions according to the given drawing.Click Finish Sketch.Select the four rectangles and click Extrude.Enter 40 mm and select the downward direction.Click OK to create the four legs.
+
+
+<img width="457" height="300" alt="image" src="https://github.com/user-attachments/assets/01ab7b36-d222-41b8-a58b-1c8ce0fb6d08" />
+
 
 ### STEP 3: 
 Select a suitable plane and click Create Sketch.Use the Line tool to draw the outline of the first slanted backrest support.Set the height according to the drawing.Click Finish Sketch.Select Extrude and enter the required thickness.Repeat the same procedure to create the second backrest support.Place both supports parallel to each other with a distance of 35 mm.
+
+<img width="173" height="180" alt="image" src="https://github.com/user-attachments/assets/695cbeaa-1b4b-45fb-add9-06e096535eb6" />
 
 ### STEP 4: 
 Select the front face of the backrest support and click Create Sketch.Use the Rectangle tool to draw the first horizontal bar between the two supports.Set the dimensions according to the given drawing.Click Finish Sketch.Select Extrude and enter the required thickness.Repeat the same procedure to create the remaining horizontal bars.Position the bars according to the dimensions shown in the drawing.
@@ -39,6 +49,9 @@ Select the front face of the backrest support and click Create Sketch.Use the Re
 Select the Modify menu and click Fillet.Select the top edges of the backrest supports.Enter the required radius according to the drawing.
 After completing the model, choose Drawing > From Design. Insert the front, top, and side views into the drawing sheet.
 
+# <img width="251" height="330" alt="image" src="https://github.com/user-attachments/assets/46fb723b-fc38-4120-a214-26e430708d5e" />
+
+# <img width="387" height="421" alt="image" src="https://github.com/user-attachments/assets/416a5144-58be-4dde-b609-2333d0917a94" />
 
 ## INPUT: 
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
